@@ -1,0 +1,26 @@
+{
+  "name": "PromptVault",
+  "short_name": "PromptVault",
+  "description": "100% offline-first prompt manager and smart template vault for rapid 1-tap copying.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F4ECD8",
+  "theme_color": "#C84B31",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
